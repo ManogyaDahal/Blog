@@ -1,0 +1,32 @@
+{{ define "main" }}
+<content>
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p>{{ . }}</p>{{ end }}
+  {{ range .Pages.GroupByDate "2006" "desc" }}
+  <h2>{{ .Key }}</h2>
+  <ul class="blog-posts">
+    {{ range .Pages }}
+    <li>
+      <span>
+        <i>
+          <time datetime='{{ .Date.Format "2006-01-02" }}' pubdate>
+            {{ .Date.Format (default "2006-01-02" .Site.Params.dateFormat) }}
+          </time>
+        </i>
+      </span>
+      {{ if .Params.link }}
+        <a href="{{ .Params.link }}" target="_blank">{{ .Title }} ↪</a>
+      {{ else }}
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{ end }}
+      <span class="post-tags">
+        {{ range .GetTerms "tags" }}
+          <a class="blog-tags" href="{{ .RelPermalink }}">#{{ lower .LinkTitle }}</a>
+        {{ end }}
+      </span>
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+</content>
+{{ end }}

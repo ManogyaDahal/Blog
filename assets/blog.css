@@ -1,0 +1,9 @@
+ul.blog-posts li .post-tags {
+  margin-left: auto;
+  text-align: right;
+}
+
+ul.blog-posts li .post-tags a.blog-tags {
+  margin-left: 12px;
+  margin-right: 0;
+}
