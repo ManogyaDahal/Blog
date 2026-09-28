@@ -1,7 +1,19 @@
 {{ define "main" }}
 <content>
-  <h1>{{ .Title }}</h1>
-  {{ with .Description }}<p>{{ . }}</p>{{ end }}
+  <div class="blog-intro">
+    <div class="blog-description">
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+    </div>
+    <div class="blog-tags-block">
+      <h3>Tags</h3>
+      <p>
+        {{ range .Site.Taxonomies.tags }}
+          <a class="blog-tags" href="{{ .Page.RelPermalink }}">#{{ lower .Page.Title }}</a>
+        {{ end }}
+      </p>
+    </div>
+  </div>
   {{ range .Pages.GroupByDate "2006" "desc" }}
   <h2>{{ .Key }}</h2>
   <ul class="blog-posts">
@@ -19,11 +31,11 @@
       {{ else }}
         <a href="{{ .RelPermalink }}">{{ .Title }}</a>
       {{ end }}
-      <span class="post-tags">
-        {{ range .GetTerms "tags" }}
-          <a class="blog-tags" href="{{ .RelPermalink }}">#{{ lower .LinkTitle }}</a>
-        {{ end }}
-      </span>
+      <!-- <span class="post-tags"> -->
+      <!--   {{ range .GetTerms "tags" }} -->
+      <!--     <a class="blog-tags" href="{{ .RelPermalink }}">#{{ lower .LinkTitle }}</a> -->
+      <!--   {{ end }} -->
+      <!-- </span> -->
     </li>
     {{ end }}
   </ul>

@@ -1,0 +1,7 @@
+{{ if or .Site.Copyright .Site.Params.madeWith }}
+<small>
+  {{ with .Site.Copyright }}{{ . }}{{ end }}
+  {{ if and .Site.Copyright .Site.Params.madeWith }} | {{ end }}
+  {{ with .Site.Params.madeWith }}{{ markdownify . }}{{ end }}
+</small>
+{{ end }}

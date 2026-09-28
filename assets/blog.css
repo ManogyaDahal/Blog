@@ -1,3 +1,49 @@
+.blog-intro {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  margin-top: 48px;
+}
+
+.blog-description {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.blog-tags-block {
+  flex: 0 1 auto;
+  max-width: 45%;
+}
+
+.blog-intro h1,
+.blog-tags-block h3 {
+  margin-top: 0;
+}
+
+.blog-description h1 {
+  margin-bottom: 0.4em;
+}
+
+.blog-tags-block h3 {
+  margin-bottom: 0.3em;
+}
+
+.blog-tags-block p {
+  margin-top: 0;
+  line-height: 2.4;
+}
+
+@media (max-width: 700px) {
+  .blog-intro {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .blog-tags-block {
+    max-width: 100%;
+  }
+}
+
 ul.blog-posts li .post-tags {
   margin-left: auto;
   text-align: right;
