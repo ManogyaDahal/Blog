@@ -15,6 +15,8 @@ see the beautiful scenery that you were longing for.
 And all of suden you realized, you won't make it or that's what you thought.
 
 
+{{< figure class="center" src="path.jpg"  caption="A man wondering which path to take" width="600px" alt="Got multiple path"  >}}
+
 And you are just stuck there between multiple path on wondering what went wrong. Sometimes if life showed you multiple path 
 just take one without overthinking as taking one of multiple path might lead to the same view that you were longing for. 
 You never know until you find out for yourself. 
