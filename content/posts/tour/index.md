@@ -23,4 +23,5 @@ I've selected few that tries to display a fragment of moments of the tour of 202
 - [Day 5: Sikles park and hill](https://app.notion.com/p/3f16ee2c3f81807b89dcd5b81236c091?v=af46ee2c3f818323895a88c2968d4b41&source=copy_link)
 - [Day 6, 7: Welcome to pokhara](https://app.notion.com/p/3f16ee2c3f8180bc9245eef735c6ecd2?v=f3a6ee2c3f818351806f88b3899bed9c&source=copy_link)
 
-Through out the journey how could I miss the [sleeping beauties](https://app.notion.com/p/3f16ee2c3f818092afd2c6f4c8e427c1?v=6186ee2c3f818349aa5708fc6bf58faa&source=copy_link).
+Through out the journey how could I miss the [sleeping beauties](https://app.notion.com/p/3f16ee2c3f818092afd2c6f4c8e427c1?v=6186ee2c3f818349aa5708fc6bf58faa&source=copy_link)
+and a lot of [unc selfies](https://app.notion.com/p/3f16ee2c3f818072bc4fce77f327660b?v=f546ee2c3f8182c68780082f5627f37b&source=copy_link).
